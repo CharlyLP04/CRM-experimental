@@ -79,11 +79,6 @@ msgid "Dear {userName},"
 msgstr "Հարգելի {userName},"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Developers"
-msgstr "Ծրագրավորողներ"
-
-#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Disabled"
 msgstr "Անջատված"
@@ -97,11 +92,6 @@ msgstr "Միացված"
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "Ադմինիստրատորի վահանակի լիարժեք հասանելիություն՝ {fullAdminStatus}"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Github"
-msgstr "GitHub"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -204,11 +194,6 @@ msgid "Reactivate workspace"
 msgstr "Վերաակտիվացնել workspace-ը"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Read Twenty's user guide"
-msgstr "Կարդացեք Twenty-ի օգտվողի ձեռնարկը"
-
-#. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset"
 msgstr "Վերականգնել"
@@ -217,11 +202,6 @@ msgstr "Վերականգնել"
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset your password 🗝"
 msgstr "Վերականգնեք ձեր գաղտնաբառը 🗝"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "San Francisco / Paris"
-msgstr "Սան Ֆրանցիսկո / Փարիզ"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -264,16 +244,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "Ձեր workspace-ը և ձեր ստեղծած ամեն ինչը պահպանելու համար ավելացրեք վճարման մեթոդ և ընտրեք սակագնային պլան։"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Twenty.com, Public Benefit Corporation"
-msgstr "Twenty.com, հասարակային շահի կորպորացիա"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "User guide"
-msgstr "Օգտվողի ձեռնարկ"
-
-#. js-lingui-explicit-id
 #: src/emails/validate-approved-access-domain.email.tsx
 #: src/emails/validate-approved-access-domain.email.tsx
 msgid "Validate domain"
@@ -283,21 +253,6 @@ msgstr "Վավերացրեք դոմենը"
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Verify Email"
 msgstr "Հաստատել էլփոստը"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Twenty's developer documentation"
-msgstr "Այցելեք Twenty-ի ծրագրավորողների փաստաթղթավորումը"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Twenty's GitHub repository"
-msgstr "Այցելեք Twenty-ի GitHub պահոցը"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Twenty's website"
-msgstr "Այցելեք Twenty-ի վեբկայքը"
 
 #. js-lingui-explicit-id
 #: src/emails/billing-trial-converting.email.tsx

@@ -79,11 +79,6 @@ msgid "Dear {userName},"
 msgstr "{userName}様,"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Developers"
-msgstr "開発者"
-
-#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Disabled"
 msgstr "無効"
@@ -97,11 +92,6 @@ msgstr "有効"
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "管理者パネルへのフルアクセス: {fullAdminStatus}"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Github"
-msgstr "ギットハブ"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -204,11 +194,6 @@ msgid "Reactivate workspace"
 msgstr "ワークスペースを再有効化"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Read Twenty's user guide"
-msgstr "Twentyのユーザーガイドを読む"
-
-#. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset"
 msgstr "リセット"
@@ -217,11 +202,6 @@ msgstr "リセット"
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset your password 🗝"
 msgstr "パスワードをリセット"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "San Francisco / Paris"
-msgstr "サンフランシスコ / パリ"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -264,16 +244,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "ワークスペースとこれまでに構築された内容を保持するには、お支払い方法を追加し、プランをお選びください。"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Twenty.com, Public Benefit Corporation"
-msgstr "Twenty.com, 公益企業"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "User guide"
-msgstr "ユーザーガイド"
-
-#. js-lingui-explicit-id
 #: src/emails/validate-approved-access-domain.email.tsx
 #: src/emails/validate-approved-access-domain.email.tsx
 msgid "Validate domain"
@@ -283,21 +253,6 @@ msgstr "ドメインを検証する"
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Verify Email"
 msgstr "メールを確認"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Twenty's developer documentation"
-msgstr "Twentyの開発者向けドキュメントを訪問"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Twenty's GitHub repository"
-msgstr "TwentyのGitHubリポジトリを訪問"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Twenty's website"
-msgstr "Twentyのウェブサイトを訪問"
 
 #. js-lingui-explicit-id
 #: src/emails/billing-trial-converting.email.tsx

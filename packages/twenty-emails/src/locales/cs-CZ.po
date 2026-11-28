@@ -79,11 +79,6 @@ msgid "Dear {userName},"
 msgstr "Vážený {userName},"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Developers"
-msgstr "Vývojáři"
-
-#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Disabled"
 msgstr "Neaktivní"
@@ -97,11 +92,6 @@ msgstr "Povoleno"
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "Úplný přístup k panelu správce: {fullAdminStatus}"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Github"
-msgstr "GitHub"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -204,11 +194,6 @@ msgid "Reactivate workspace"
 msgstr "Znovu aktivovat pracovní prostor"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Read Twenty's user guide"
-msgstr "Přečtěte si uživatelskou příručku projektu Twenty"
-
-#. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset"
 msgstr "Obnovit"
@@ -217,11 +202,6 @@ msgstr "Obnovit"
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset your password 🗝"
 msgstr "Obnovte své heslo 🗝"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "San Francisco / Paris"
-msgstr "San Francisco / Paříž"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -264,16 +244,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "Abyste si zachovali svůj pracovní prostor a vše, co jste vytvořili, přidejte platební metodu a vyberte si tarif."
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Twenty.com, Public Benefit Corporation"
-msgstr "Twenty.com, veřejná prospěšná společnost"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "User guide"
-msgstr "Uživatelská příručka"
-
-#. js-lingui-explicit-id
 #: src/emails/validate-approved-access-domain.email.tsx
 #: src/emails/validate-approved-access-domain.email.tsx
 msgid "Validate domain"
@@ -283,21 +253,6 @@ msgstr "Ověřit doménu"
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Verify Email"
 msgstr "Ověřit e-mail"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Twenty's developer documentation"
-msgstr "Navštivte vývojářskou dokumentaci projektu Twenty"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Twenty's GitHub repository"
-msgstr "Navštivte úložiště GitHub projektu Twenty"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Twenty's website"
-msgstr "Navštivte stránky Twenty"
 
 #. js-lingui-explicit-id
 #: src/emails/billing-trial-converting.email.tsx
