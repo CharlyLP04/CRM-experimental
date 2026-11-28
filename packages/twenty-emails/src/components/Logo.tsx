@@ -1,17 +1,19 @@
-import { Img } from 'react-email';
+import { Text } from 'react-email';
 
-const logoStyle = {
-  marginBottom: '40px',
-};
-
-export const Logo = () => {
-  return (
-    <Img
-      src="https://app.twenty.com/images/icons/windows11/Square150x150Logo.scale-100.png"
-      alt="Twenty logo"
-      width="40"
-      height="40"
-      style={logoStyle}
-    />
-  );
-};
+export const Logo = () => (
+  <Text
+    style={{
+      backgroundColor: '#101713',
+      borderRadius: '8px',
+      color: '#ffffff',
+      fontFamily: 'Arial, sans-serif',
+      fontSize: '28px',
+      fontWeight: 700,
+      margin: '0 0 40px',
+      padding: '20px',
+    }}
+  >
+    <span style={{ color: '#69b45f' }}>&gt;_ </span>
+    Grid<span style={{ color: '#a6a6a6' }}>.mx</span>
+  </Text>
+);

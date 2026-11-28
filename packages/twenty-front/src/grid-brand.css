@@ -1,0 +1,42 @@
+/* Grid overrides stay separate from generated upstream design tokens. */
+.light {
+  --t-accent-primary: #c8edcc;
+  --t-accent-secondary: #c8edcc;
+  --t-accent-tertiary: #e6f6e8;
+  --t-accent-quaternary: #f3fbf4;
+  --t-accent-accent3570: #58a561;
+  --t-accent-accent4060: #58a561;
+  --t-accent-accent1: #fbfefb;
+  --t-accent-accent2: #f3fbf4;
+  --t-accent-accent3: #e6f6e8;
+  --t-accent-accent4: #d9f0dc;
+  --t-accent-accent5: #c8edcc;
+  --t-accent-accent6: #a9dcb0;
+  --t-accent-accent7: #81c88b;
+  --t-accent-accent8: #58a561;
+  --t-accent-accent9: #287a36;
+  --t-accent-accent10: #216a2e;
+  --t-accent-accent11: #22642d;
+  --t-accent-accent12: #14351a;
+}
+
+.dark {
+  --t-accent-primary: #244a2a;
+  --t-accent-secondary: #244a2a;
+  --t-accent-tertiary: #182c1c;
+  --t-accent-quaternary: #141f16;
+  --t-accent-accent3570: #69b45f;
+  --t-accent-accent4060: #69b45f;
+  --t-accent-accent1: #101713;
+  --t-accent-accent2: #141f16;
+  --t-accent-accent3: #182c1c;
+  --t-accent-accent4: #1d3b22;
+  --t-accent-accent5: #244a2a;
+  --t-accent-accent6: #2d5d34;
+  --t-accent-accent7: #3c7942;
+  --t-accent-accent8: #69b45f;
+  --t-accent-accent9: #69b45f;
+  --t-accent-accent10: #7ac66f;
+  --t-accent-accent11: #9adb91;
+  --t-accent-accent12: #d8f5d3;
+}

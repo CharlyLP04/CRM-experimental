@@ -1,3 +1,4 @@
+import { GRID_BRAND } from '@/branding/constants/GridBrand';
 import { Logo } from '@/auth/components/Logo';
 import { StyledAuthContent } from '@/auth/components/StyledAuthContent';
 import { Title } from '@/auth/components/Title';
@@ -10,6 +11,14 @@ import { type JSX } from 'react';
 import { AppPath } from 'twenty-shared/types';
 import { themeCssVariables } from 'twenty-ui/theme';
 import { type PublicWorkspaceData } from '~/generated-metadata/graphql';
+
+const StyledBrandSignature = styled.p`
+  color: ${themeCssVariables.font.color.secondary};
+  font-size: ${themeCssVariables.font.size.sm};
+  line-height: 1.5;
+  margin: 0;
+  text-align: center;
+`;
 
 const StyledTitleContainer = styled.div`
   line-height: 1.2;
@@ -51,6 +60,9 @@ export const SignInUpStandardContent = ({
           to={AppPath.SignInUp}
         />
       </AnimatedEaseIn>
+      <StyledBrandSignature>
+        {GRID_BRAND.name} — {GRID_BRAND.tagline}
+      </StyledBrandSignature>
       <StyledTitleContainer>
         <Title animate>{title}</Title>
       </StyledTitleContainer>
